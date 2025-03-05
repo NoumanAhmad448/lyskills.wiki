@@ -72,10 +72,10 @@ npm -v
 <h2>📁 <strong>Step 4: Create Required Directories</strong></h2>
 <p>Run the following commands to create <strong>storage</strong> directories:</p>
 <pre><code class="language-sh">mkdir -p /home/nomilyskills/public_html/storage/app 
-mkdir -p /home/nomilyskills/public_html/storage/framework/cache
-mkdir -p /home/nomilyskills/public_html/storage/framework/sessions 
-mkdir -p /home/nomilyskills/public_html/storage/framework/views
-mkdir -p /home/nomilyskills/public_html/storage/logs
+mkdir -p storage/framework/cache
+mkdir -p storage/framework/sessions 
+mkdir -p storage/framework/views
+mkdir -p storage/logs
 </code></pre>
 <hr>
 <h2>🎼 <strong>Step 5: Install Dependencies</strong></h2>
